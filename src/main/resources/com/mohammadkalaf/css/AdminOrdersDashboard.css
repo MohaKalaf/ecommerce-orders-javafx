@@ -1,0 +1,380 @@
+.root-container {
+    -fx-background-color: #1E1E1E;
+}
+
+/* SIDEBAR STYLES */
+.sidebar {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.avatar-block {
+    -fx-padding: 0;
+}
+
+.avatar-name {
+    -fx-text-fill: rgba(255, 255, 255, 0.7);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.avatar-role {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-family: "Inter 20pt Regular";
+    -fx-font-size: 20px;
+}
+
+.nav-item {
+    -fx-padding: 8px 16px;
+    -fx-spacing: 16px;
+    -fx-alignment: center-left;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.nav-item:hover {
+    -fx-background-color: #3A3A3A;
+}
+
+.nav-item-active {
+    -fx-background-color: #444444;
+}
+
+.nav-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.nav-label-active {
+    -fx-text-fill: #F5F5F5;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.switch-field {
+    -fx-padding: 37px 16px;
+}
+
+.switch-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.switch-track {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-min-width: 55px;
+    -fx-max-width: 55px;
+    -fx-min-height: 28px;
+    -fx-max-height: 28px;
+}
+
+/* TOP CONTROLS */
+.page-title {
+    -fx-text-fill: #F5F5F5;
+    -fx-font-family: "Inter 28pt Bold"; /* Fixed: FontLoader resolves this correctly as bold */
+    -fx-font-size: 48px;
+    -fx-padding: 0;
+}
+
+.control-dropdown {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px 16px;
+    -fx-spacing: 8px;
+    -fx-pref-height: 53px;
+}
+
+.dropdown-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+/* Dynamic states for dropdown trigger labels managed by the controller */
+.dropdown-label-active {
+    -fx-text-fill: #FFFFFF;
+}
+
+.dropdown-label-default {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+}
+
+.search-box {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-radius: 9999px;
+    -fx-background-radius: 9999px;
+    -fx-padding: 0 16px;
+    -fx-pref-width: 348px;
+    -fx-pref-height: 60px;
+}
+
+.search-input {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 0;
+}
+
+/* TABLE VIEW STYLES */
+.orders-table {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #757575;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cell-size: 72px;
+}
+
+.orders-table .column-header-background {
+    -fx-background-color: #444444;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-border-color: transparent transparent #757575 transparent;
+    -fx-border-width: 2px;
+}
+
+.orders-table .column-header,
+.orders-table .filler,
+.orders-table .corner {
+    -fx-background-color: transparent;
+    -fx-size: 80px;
+    -fx-border-color: transparent;
+}
+
+.orders-table .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 28pt SemiBold";
+    -fx-font-size: 32px;
+    -fx-font-weight: normal; /* Strips Modena's default bold, fixing the italic fallback bug */
+    -fx-alignment: center;
+}
+
+.orders-table .table-row-cell {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: transparent transparent #757575 transparent;
+    -fx-border-width: 2px;
+}
+
+.orders-table .table-row-cell:empty {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: transparent;
+}
+
+.orders-table .table-cell {
+    -fx-text-fill: rgba(255, 255, 255, 0.7);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-alignment: center;
+    -fx-border-color: transparent;
+}
+
+/* Darken scrollbars if they appear */
+.orders-table .scroll-bar:vertical,
+.orders-table .scroll-bar:horizontal {
+    -fx-background-color: #1E1E1E;
+}
+
+/* BOTTOM CONTROLS */
+.pagination-container {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-spacing: 8px;
+    -fx-pref-height: 60px;
+}
+
+.pagination-button-disabled {
+    -fx-padding: 8px 12px;
+    -fx-spacing: 8px;
+    -fx-opacity: 0.5;
+}
+
+.pagination-label-disabled {
+    -fx-text-fill: rgba(255, 255, 255, 0.7);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.pagination-button {
+    -fx-padding: 8px 12px;
+    -fx-spacing: 8px;
+    -fx-cursor: hand;
+}
+
+.pagination-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.pagination-page {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 8px 12px;
+    -fx-cursor: hand;
+}
+
+.pagination-page-active {
+    -fx-background-color: #F5F5F5;
+    -fx-text-fill: #1E1E1E;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 8px 12px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.pagination-gap {
+    -fx-text-fill: #000000;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 8px 16px;
+}
+
+.primary-button {
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D9D9D9;
+    -fx-border-width: 4px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #1E1E1E;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 12px 21px;
+    -fx-graphic-text-gap: 16px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #D6D6D6;
+}
+
+/* DYNAMIC STATUS BADGE CLASSES */
+.status-badge {
+    -fx-padding: 12px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-alignment: center;
+}
+
+/* =======================================================================
+   BREADCRUMB & EXTRA STYLES
+   ======================================================================= */
+.breadcrumb-clickable {
+    -fx-cursor: hand;
+}
+
+.breadcrumb-clickable:hover {
+    -fx-text-fill: #B0B0B0;
+}
+
+.breadcrumb-separator {
+    -fx-text-fill: #757575;
+}
+
+.status-pending { -fx-background-color: #6C757D; }
+.status-processing { -fx-background-color: #007BFF; }
+.status-shipped { -fx-background-color: #17A2B8; }
+.status-delivered { -fx-background-color: #28A745; }
+.status-returned { -fx-background-color: #FD7E14; }
+.status-cancelled { -fx-background-color: #DC3545; }
+
+/* DROPDOWN MENU STYLES */
+.context-menu {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-width: 1px;
+    -fx-padding: 5px;
+}
+
+.menu-item {
+    -fx-padding: 8px 16px;
+}
+
+.menu-item .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+.menu-item:focused {
+    -fx-background-color: #444444;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: #F5F5F5;
+}
+
+/* =======================================================================
+   PRODUCTS DASHBOARD SPECIFICS (Card Grid Layout)
+   ======================================================================= */
+
+.product-card {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #3E3E3E;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);
+}
+
+.product-image-placeholder {
+    -fx-fill: #3E3E3E;
+}
+
+.product-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.product-category {
+    -fx-text-fill: #A0A0A0;
+    -fx-font-size: 13px;
+}
+
+.product-price {
+    -fx-text-fill: #4CAF50; /* Green pop for price */
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.product-edit-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #FFFFFF;
+    -fx-border-radius: 6px;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+    -fx-padding: 8px;
+}
+
+.product-edit-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.1);
+}
+
+.price-slider .track {
+    -fx-background-color: #3E3E3E;
+}
+
+.price-slider .thumb {
+    -fx-background-color: #FFFFFF;
+}

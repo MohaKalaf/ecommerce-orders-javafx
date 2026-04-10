@@ -1,0 +1,593 @@
+/*
+ * Order Details View - Dark Theme
+ * Colors extracted from Figma design
+ *
+ * Palette:
+ *   Background:     #1E1E1E
+ *   Surface:        #2C2C2C
+ *   Surface Active: #444444
+ *   Border:         #757575
+ *   Text Primary:   #FFFFFF
+ *   Text Muted:     rgba(255,255,255,0.4)
+ *   Accent (Ship):  #17A2B8
+ *   Danger:         #FF3A37
+ *   Font:           Inter / System, Semi Bold 600, 14-16px (scaled from 24px@1920)
+ */
+
+/* ============================================================
+   ROOT
+   ============================================================ */
+.root-pane {
+    -fx-background-color: #1E1E1E;
+    -fx-font-family: "Inter", "Segoe UI", "System";
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.top-bar {
+    -fx-padding: 16 24 16 24;
+    -fx-background-color: #1E1E1E;
+}
+
+.breadcrumb-text {
+    -fx-text-fill: rgba(255, 255, 255, 0.5);
+    -fx-font-size: 22px;
+    -fx-font-weight: normal;
+}
+
+.breadcrumb-separator {
+    -fx-text-fill: rgba(255, 255, 255, 0.35);
+    -fx-font-size: 22px;
+}
+
+.breadcrumb-active {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* ============================================================
+   BUTTONS (shared)
+   ============================================================ */
+.action-btn {
+    -fx-background-color: #2C2C2C;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 18;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-graphic-text-gap: 10;
+}
+
+.action-btn:hover {
+    -fx-background-color: #3A3A3A;
+}
+
+.action-btn:pressed {
+    -fx-background-color: #444444;
+}
+
+.cancel-btn {
+    -fx-background-color: #FF3A37;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 18;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #F5F5F5;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-graphic-text-gap: 10;
+}
+
+.cancel-btn:hover {
+    -fx-background-color: #E5332F;
+}
+
+.cancel-btn:pressed {
+    -fx-background-color: #CC2D2A;
+}
+
+.btn-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #FFFFFF;
+    -fx-stroke-width: 2;
+    -fx-scale-x: 0.7;
+    -fx-scale-y: 0.7;
+}
+
+.btn-icon-white {
+    -fx-fill: transparent;
+    -fx-stroke: #FFFFFF;
+    -fx-stroke-width: 2;
+    -fx-scale-x: 0.7;
+    -fx-scale-y: 0.7;
+}
+
+/* ============================================================
+   SEARCH FIELD
+   ============================================================ */
+.search-field {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+    -fx-background-radius: 999;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 18;
+    -fx-pref-width: 240;
+}
+
+.search-field:focused {
+    -fx-border-color: #757575;
+    -fx-background-color: #1E1E1E;
+    -fx-effect: none;
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+.sidebar {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-pref-width: 220;
+    -fx-padding: 20 16;
+    -fx-margin: 16;
+}
+
+.sidebar-profile {
+    -fx-padding: 0 0 16 0;
+}
+
+.avatar-container {
+    -fx-pref-width: 48;
+    -fx-pref-height: 48;
+}
+
+.avatar-circle {
+    -fx-fill: #444444;
+    -fx-stroke: #757575;
+    -fx-stroke-width: 1;
+}
+
+.avatar-initial {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.profile-name {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.profile-role {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 12px;
+}
+
+/* Navigation Items */
+.nav-list {
+    -fx-padding: 8 0;
+}
+
+.nav-item {
+    -fx-padding: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.nav-item:hover {
+    -fx-background-color: #3A3A3A;
+}
+
+.nav-item-active {
+    -fx-background-color: #444444;
+    -fx-background-radius: 8;
+}
+
+.nav-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #FFFFFF;
+    -fx-stroke-width: 2;
+    -fx-scale-x: 0.65;
+    -fx-scale-y: 0.65;
+}
+
+.nav-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.nav-label-active {
+    -fx-text-fill: #F5F5F5;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+/* Dark Mode Toggle */
+.dark-mode-toggle {
+    -fx-padding: 8;
+}
+
+.dark-mode-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.toggle-switch {
+    -fx-background-color: #17A2B8;
+    -fx-background-radius: 12;
+    -fx-padding: 3 20 3 3;
+    -fx-pref-width: 48;
+    -fx-pref-height: 24;
+    -fx-cursor: hand;
+}
+
+.toggle-switch:selected {
+    -fx-background-color: #17A2B8;
+}
+
+/* ============================================================
+   CONTENT AREA
+   ============================================================ */
+.content-area {
+    -fx-padding: 8 24 16 24;
+}
+
+/* Customer Info */
+.customer-row {
+    -fx-padding: 8 0;
+}
+
+.section-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 18px;
+    -fx-font-weight: normal;
+}
+
+.customer-avatar-container {
+    -fx-pref-width: 72;
+    -fx-pref-height: 72;
+}
+
+.customer-avatar-circle {
+    -fx-fill: #444444;
+    -fx-stroke: #757575;
+    -fx-stroke-width: 1;
+}
+
+.customer-avatar-initial {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.customer-name {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+}
+
+.customer-id {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 16px;
+}
+
+/* Status Box */
+.status-box {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 16 20;
+}
+
+.status-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 18px;
+    -fx-font-weight: 500;
+}
+
+.status-badge-shipped {
+    -fx-background-color: #17A2B8;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 10;
+    -fx-background-radius: 8;
+}
+
+.status-badge-pending {
+    -fx-background-color: #FFC107;
+    -fx-text-fill: #1E1E1E;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 10;
+    -fx-background-radius: 8;
+}
+
+.status-badge-delivered {
+    -fx-background-color: #28A745;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 10;
+    -fx-background-radius: 8;
+}
+
+.status-badge-cancelled {
+    -fx-background-color: #FF3A37;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 10;
+    -fx-background-radius: 8;
+}
+
+/* ============================================================
+   PRODUCT TABLE
+   ============================================================ */
+.product-table {
+    -fx-background-color: transparent;
+    -fx-border-color: #757575;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-table-cell-border-color: transparent;
+}
+
+/* Table column headers */
+.product-table .column-header-background {
+    -fx-background-color: #444444;
+    -fx-background-radius: 6 6 0 0;
+}
+
+.product-table .column-header-background .filler {
+    -fx-background-color: #444444;
+}
+
+.product-table .column-header {
+    -fx-background-color: #444444;
+    -fx-border-color: transparent transparent #757575 transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-padding: 14 12;
+}
+
+.product-table .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-alignment: CENTER;
+}
+
+/* Table rows */
+.product-table .table-row-cell {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: transparent transparent #757575 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.product-table .table-row-cell:odd {
+    -fx-background-color: #2C2C2C;
+}
+
+.product-table .table-row-cell:selected {
+    -fx-background-color: #3A3A3A;
+}
+
+.product-table .table-row-cell:hover {
+    -fx-background-color: #333333;
+}
+
+.product-table .table-row-cell:empty {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: transparent;
+}
+
+/* Table cells */
+.product-table .table-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+    -fx-alignment: CENTER;
+    -fx-padding: 16 8;
+}
+
+/* Scrollbar styling */
+.product-table .scroll-bar:vertical {
+    -fx-background-color: #2C2C2C;
+    -fx-pref-width: 8;
+}
+
+.product-table .scroll-bar:vertical .thumb {
+    -fx-background-color: #757575;
+    -fx-background-radius: 4;
+}
+
+.product-table .scroll-bar:vertical .track {
+    -fx-background-color: #2C2C2C;
+}
+
+.product-table .scroll-bar:vertical .increment-button,
+.product-table .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.product-table .scroll-bar:vertical .increment-arrow,
+.product-table .scroll-bar:vertical .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.product-table .scroll-bar:horizontal {
+    -fx-background-color: #2C2C2C;
+    -fx-pref-height: 8;
+}
+
+.product-table .scroll-bar:horizontal .thumb {
+    -fx-background-color: #757575;
+    -fx-background-radius: 4;
+}
+
+.product-table .scroll-bar:horizontal .track {
+    -fx-background-color: #2C2C2C;
+}
+
+.product-table .scroll-bar:horizontal .increment-button,
+.product-table .scroll-bar:horizontal .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.product-table .scroll-bar:horizontal .increment-arrow,
+.product-table .scroll-bar:horizontal .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* Remove default focus ring on table */
+.product-table:focused {
+    -fx-background-color: transparent;
+    -fx-effect: none;
+}
+
+/* Column resize line */
+.product-table .column-resize-line {
+    -fx-stroke: #757575;
+}
+
+/* Placeholder */
+.product-table .placeholder .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-size: 14px;
+}
+
+/* ============================================================
+   ACTION CELL BUTTONS (Delete / View)
+   ============================================================ */
+.action-cell-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4;
+    -fx-cursor: hand;
+}
+
+.action-cell-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 4;
+}
+
+.action-cell-icon {
+    -fx-fill: transparent;
+    -fx-stroke: rgba(255, 255, 255, 0.7);
+    -fx-stroke-width: 2;
+    -fx-scale-x: 0.6;
+    -fx-scale-y: 0.6;
+}
+
+/* ============================================================
+   BOTTOM ROW
+   ============================================================ */
+.bottom-row {
+    -fx-padding: 8 0;
+}
+
+/* Pagination */
+.pagination-bar {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 6 8;
+}
+
+.pagination-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 6 10;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.pagination-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pagination-btn-disabled {
+    -fx-opacity: 0.5;
+}
+
+.pagination-page {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-padding: 4 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.pagination-page:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pagination-page-active {
+    -fx-background-color: #F5F5F5;
+    -fx-text-fill: #1E1E1E;
+}
+
+.pagination-page-active:hover {
+    -fx-background-color: #E0E0E0;
+}
+
+/* ============================================================
+   FOCUS / MISC OVERRIDES
+   ============================================================ */
+.button:focused,
+.text-field:focused,
+.toggle-button:focused,
+.table-view:focused {
+    -fx-effect: none;
+}
+
+/* Remove sort arrows column header default styling bleed */
+.product-table .arrow {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 3 3 3 3;
+    -fx-shape: "M 0 0 L 7 0 L 3.5 4 z";
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #2C2C2C;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #757575;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-font-size: 12px;
+}

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.SVGPath?>
+
+<VBox maxWidth="302.0" minWidth="302.0" prefWidth="302.0" styleClass="sidebar" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mohammadkalaf.controllers.SidebarController">
+    <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="avatar-block">
+        <Circle fill="#D9D9D9" radius="30.0" />
+        <VBox alignment="CENTER_LEFT" spacing="2.0">
+            <Label fx:id="userNameLabel" styleClass="avatar-name" text="Loading..." />
+            <Label fx:id="userRoleLabel" styleClass="avatar-role" text="Loading..." />
+        </VBox>
+    </HBox>
+
+    <Region prefHeight="40.0" />
+
+    <VBox layoutX="51.0" layoutY="140.0" spacing="16.0">
+        <HBox fx:id="navDashboard" onMouseClicked="#navigateToDashboard" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 0 9.333 L 12 0 L 24 9.333 L 24 24 C 24 24.707 23.719 25.385 23.218 25.885 C 22.718 26.385 22.040 26.666 21.333 26.666 L 2.666 26.666 C 1.959 26.666 1.281 26.385 0.781 25.885 C 0.280 25.385 0 24.707 0 24 L 0 9.333 Z M 8 26.666 L 8 13.333 L 16 13.333 L 16 26.666" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblDashboard" styleClass="nav-label" text="Dashboard" />
+        </HBox>
+
+        <HBox fx:id="navProducts" onMouseClicked="#navigateToProducts" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 10.666 28 C 11.403 28 12 27.403 12 26.666 C 12 25.930 11.403 25.333 10.666 25.333 C 9.930 25.333 9.333 25.930 9.333 26.666 C 9.333 27.403 9.930 28 10.666 28 Z M 25.333 28 C 26.069 28 26.666 27.403 26.666 26.666 C 26.666 25.930 26.069 25.333 25.333 25.333 C 24.596 25.333 24 25.930 24 26.666 C 24 27.403 24.596 28 25.333 28 Z M 0 0 L 5.333 0 L 8.906 17.853 C 9.028 18.467 9.362 19.018 9.850 19.411 C 10.337 19.803 10.947 20.011 11.573 20 L 24.533 20 C 25.159 20.011 25.769 19.803 26.256 19.411 C 26.744 19.018 27.078 18.467 27.200 17.853 L 29.333 6.666 L 6.666 6.666" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblProducts" styleClass="nav-label" text="Products" />
+        </HBox>
+
+        <HBox fx:id="navCustomer" onMouseClicked="#navigateToCustomer" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 21.333 24 L 21.333 21.333 C 21.333 19.918 20.771 18.562 19.771 17.562 C 18.771 16.561 17.414 16 16 16 L 5.333 16 C 3.918 16 2.562 16.561 1.562 17.562 C 0.561 18.562 0 19.918 0 21.333 L 0 24 M 10.666 10.666 C 13.612 10.666 16 8.278 16 5.333 C 16 2.387 13.612 0 10.666 0 C 7.721 0 5.333 2.387 5.333 5.333 C 5.333 8.278 7.721 10.666 10.666 10.666 Z" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblCustomer" styleClass="nav-label" text="Customer" />
+        </HBox>
+
+        <HBox fx:id="navOrders" onMouseClicked="#navigateToOrders" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 24 18.663 L 24 7.997 C 23.999 7.529 23.876 7.070 23.642 6.665 C 23.408 6.260 23.071 5.924 22.666 5.690 L 13.333 0.357 C 12.927 0.123 12.468 0 12 0 C 11.531 0 11.072 0.123 10.666 0.357 L 1.333 5.690 C 0.928 5.924 0.591 6.260 0.357 6.665 C 0.123 7.070 0 7.529 0 7.997 L 0 18.663 C 0 19.131 0.123 19.590 0.357 19.995 C 0.591 20.400 0.928 20.736 1.333 20.970 L 10.666 26.303 C 11.072 26.537 11.531 26.661 12 26.661 C 12.468 26.661 12.927 26.537 13.333 26.303 L 22.666 20.970 C 23.071 20.736 23.408 20.400 23.642 19.995 C 23.876 19.590 23.999 19.131 24 18.663 Z M 0.360 6.610 L 12 13.343 L 23.639 6.610 M 18 9.863 L 6 2.943 M 12 26.770 L 12 13.330" fill="TRANSPARENT" stroke="#F5F5F5" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblOrders" styleClass="nav-label" text="Orders" />
+        </HBox>
+
+        <HBox fx:id="navDelivery" onMouseClicked="#navigateToDelivery" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 20 0 L 0 0 L 0 17.333 L 20 17.333 L 20 0 Z M 20 6.666 L 25.333 6.666 L 29.333 10.666 L 29.333 17.333 L 20 17.333 L 20 6.666 Z M 6 24 C 7.840 24 9.333 22.507 9.333 20.666 C 9.333 18.825 7.840 17.333 6 17.333 C 4.159 17.333 2.666 18.825 2.666 20.666 C 2.666 22.507 4.159 24 6 24 Z M 23.333 24 C 25.174 24 26.666 22.507 26.666 20.666 C 26.666 18.825 25.174 17.333 23.333 17.333 C 21.492 17.333 20 18.825 20 20.666 C 20 22.507 21.492 24 23.333 24 Z" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblDelivery" styleClass="nav-label" text="Delivery" />
+        </HBox>
+
+        <HBox fx:id="navInventory" onMouseClicked="#navigateToInventory" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 26.666 6.666 L 26.666 24 L 2.666 24 L 2.666 6.666 M 29.333 0 L 0 0 L 0 6.666 L 29.333 6.666 L 29.333 0 Z M 12 12 L 17.333 12" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblInventory" styleClass="nav-label" text="Inventory" />
+        </HBox>
+
+        <HBox fx:id="navReviews" onMouseClicked="#navigateToReviews" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 26.666 0 L 17.333 26.666 L 12 14.666 L 0 9.333 L 26.666 0 Z M 26.666 0 L 12 14.666" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblReviews" styleClass="nav-label" text="Reviews" />
+        </HBox>
+
+        <HBox fx:id="navFinance" onMouseClicked="#navigateToFinance" styleClass="nav-item" style="-fx-cursor: hand;">
+            <StackPane minHeight="32.0" minWidth="32.0">
+                <SVGPath content="M 16 21.333 L 16 8 M 8 21.333 L 8 0 M 0 21.333 L 0 13.333" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="3.0" />
+            </StackPane>
+            <Label fx:id="lblFinance" styleClass="nav-label" text="Finance" />
+        </HBox>
+    </VBox>
+
+    <Region VBox.vgrow="ALWAYS" />
+
+    <HBox fx:id="darkModeToggle" alignment="CENTER_LEFT" onMouseClicked="#toggleDarkMode" style="-fx-cursor: hand;">
+        <Label styleClass="switch-label" text="Dark mode" />
+
+        <Region HBox.hgrow="ALWAYS" />
+
+        <StackPane alignment="CENTER">
+            <HBox alignment="CENTER_LEFT" prefHeight="28.0" prefWidth="55.0" styleClass="switch-track" />
+            <Circle fx:id="toggleCircle" fill="WHITE" radius="9.0" />
+        </StackPane>
+    </HBox>
+</VBox>

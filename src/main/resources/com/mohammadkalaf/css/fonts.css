@@ -1,0 +1,437 @@
+/* AUTO-GENERATED FONT CLASSES */
+
+/* Use standard classes (e.g., .inter-24-bold) for fixed sizes */
+/* Use -nosize classes (e.g., .inter-24-bold-nosize) for custom SceneBuilder sizing */
+
+.inter-18-thin {
+    -fx-font-family: "Inter 18pt Thin";
+    -fx-font-size: 18px;
+}
+.inter-18-thin-nosize {
+    -fx-font-family: "Inter 18pt Thin";
+}
+
+.inter-18-thinitalic {
+    -fx-font-family: "Inter 18pt Thin Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-thinitalic-nosize {
+    -fx-font-family: "Inter 18pt Thin Italic";
+}
+
+.inter-18-extralight {
+    -fx-font-family: "Inter 18pt ExtraLight";
+    -fx-font-size: 18px;
+}
+.inter-18-extralight-nosize {
+    -fx-font-family: "Inter 18pt ExtraLight";
+}
+
+.inter-18-extralightitalic {
+    -fx-font-family: "Inter 18pt ExtraLight Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-extralightitalic-nosize {
+    -fx-font-family: "Inter 18pt ExtraLight Italic";
+}
+
+.inter-18-light {
+    -fx-font-family: "Inter 18pt Light";
+    -fx-font-size: 18px;
+}
+.inter-18-light-nosize {
+    -fx-font-family: "Inter 18pt Light";
+}
+
+.inter-18-lightitalic {
+    -fx-font-family: "Inter 18pt Light Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-lightitalic-nosize {
+    -fx-font-family: "Inter 18pt Light Italic";
+}
+
+.inter-18-regular {
+    -fx-font-family: "Inter 18pt Regular";
+    -fx-font-size: 18px;
+}
+.inter-18-regular-nosize {
+    -fx-font-family: "Inter 18pt Regular";
+}
+
+.inter-18-italic {
+    -fx-font-family: "Inter 18pt Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-italic-nosize {
+    -fx-font-family: "Inter 18pt Italic";
+}
+
+.inter-18-medium {
+    -fx-font-family: "Inter 18pt Medium";
+    -fx-font-size: 18px;
+}
+.inter-18-medium-nosize {
+    -fx-font-family: "Inter 18pt Medium";
+}
+
+.inter-18-mediumitalic {
+    -fx-font-family: "Inter 18pt Medium Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-mediumitalic-nosize {
+    -fx-font-family: "Inter 18pt Medium Italic";
+}
+
+.inter-18-semibold {
+    -fx-font-family: "Inter 18pt SemiBold";
+    -fx-font-size: 18px;
+}
+.inter-18-semibold-nosize {
+    -fx-font-family: "Inter 18pt SemiBold";
+}
+
+.inter-18-semibolditalic {
+    -fx-font-family: "Inter 18pt SemiBold Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-semibolditalic-nosize {
+    -fx-font-family: "Inter 18pt SemiBold Italic";
+}
+
+.inter-18-bold {
+    -fx-font-family: "Inter 18pt Bold";
+    -fx-font-size: 18px;
+}
+.inter-18-bold-nosize {
+    -fx-font-family: "Inter 18pt Bold";
+}
+
+.inter-18-bolditalic {
+    -fx-font-family: "Inter 18pt Bold Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-bolditalic-nosize {
+    -fx-font-family: "Inter 18pt Bold Italic";
+}
+
+.inter-18-extrabold {
+    -fx-font-family: "Inter 18pt ExtraBold";
+    -fx-font-size: 18px;
+}
+.inter-18-extrabold-nosize {
+    -fx-font-family: "Inter 18pt ExtraBold";
+}
+
+.inter-18-extrabolditalic {
+    -fx-font-family: "Inter 18pt ExtraBold Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-extrabolditalic-nosize {
+    -fx-font-family: "Inter 18pt ExtraBold Italic";
+}
+
+.inter-18-black {
+    -fx-font-family: "Inter 18pt Black";
+    -fx-font-size: 18px;
+}
+.inter-18-black-nosize {
+    -fx-font-family: "Inter 18pt Black";
+}
+
+.inter-18-blackitalic {
+    -fx-font-family: "Inter 18pt Black Italic";
+    -fx-font-size: 18px;
+}
+.inter-18-blackitalic-nosize {
+    -fx-font-family: "Inter 18pt Black Italic";
+}
+
+.inter-24-thin {
+    -fx-font-family: "Inter 24pt Thin";
+    -fx-font-size: 24px;
+}
+.inter-24-thin-nosize {
+    -fx-font-family: "Inter 24pt Thin";
+}
+
+.inter-24-thinitalic {
+    -fx-font-family: "Inter 24pt Thin Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-thinitalic-nosize {
+    -fx-font-family: "Inter 24pt Thin Italic";
+}
+
+.inter-24-extralight {
+    -fx-font-family: "Inter 24pt ExtraLight";
+    -fx-font-size: 24px;
+}
+.inter-24-extralight-nosize {
+    -fx-font-family: "Inter 24pt ExtraLight";
+}
+
+.inter-24-extralightitalic {
+    -fx-font-family: "Inter 24pt ExtraLight Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-extralightitalic-nosize {
+    -fx-font-family: "Inter 24pt ExtraLight Italic";
+}
+
+.inter-24-light {
+    -fx-font-family: "Inter 24pt Light";
+    -fx-font-size: 24px;
+}
+.inter-24-light-nosize {
+    -fx-font-family: "Inter 24pt Light";
+}
+
+.inter-24-lightitalic {
+    -fx-font-family: "Inter 24pt Light Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-lightitalic-nosize {
+    -fx-font-family: "Inter 24pt Light Italic";
+}
+
+.inter-24-regular {
+    -fx-font-family: "Inter 24pt Regular";
+    -fx-font-size: 24px;
+}
+.inter-24-regular-nosize {
+    -fx-font-family: "Inter 24pt Regular";
+}
+
+.inter-24-italic {
+    -fx-font-family: "Inter 24pt Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-italic-nosize {
+    -fx-font-family: "Inter 24pt Italic";
+}
+
+.inter-24-medium {
+    -fx-font-family: "Inter 24pt Medium";
+    -fx-font-size: 24px;
+}
+.inter-24-medium-nosize {
+    -fx-font-family: "Inter 24pt Medium";
+}
+
+.inter-24-mediumitalic {
+    -fx-font-family: "Inter 24pt Medium Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-mediumitalic-nosize {
+    -fx-font-family: "Inter 24pt Medium Italic";
+}
+
+.inter-24-semibold {
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+.inter-24-semibold-nosize {
+    -fx-font-family: "Inter 24pt SemiBold";
+}
+
+.inter-24-semibolditalic {
+    -fx-font-family: "Inter 24pt SemiBold Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-semibolditalic-nosize {
+    -fx-font-family: "Inter 24pt SemiBold Italic";
+}
+
+.inter-24-bold {
+    -fx-font-family: "Inter 24pt Bold";
+    -fx-font-size: 24px;
+}
+.inter-24-bold-nosize {
+    -fx-font-family: "Inter 24pt Bold";
+}
+
+.inter-24-bolditalic {
+    -fx-font-family: "Inter 24pt Bold Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-bolditalic-nosize {
+    -fx-font-family: "Inter 24pt Bold Italic";
+}
+
+.inter-24-extrabold {
+    -fx-font-family: "Inter 24pt ExtraBold";
+    -fx-font-size: 24px;
+}
+.inter-24-extrabold-nosize {
+    -fx-font-family: "Inter 24pt ExtraBold";
+}
+
+.inter-24-extrabolditalic {
+    -fx-font-family: "Inter 24pt ExtraBold Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-extrabolditalic-nosize {
+    -fx-font-family: "Inter 24pt ExtraBold Italic";
+}
+
+.inter-24-black {
+    -fx-font-family: "Inter 24pt Black";
+    -fx-font-size: 24px;
+}
+.inter-24-black-nosize {
+    -fx-font-family: "Inter 24pt Black";
+}
+
+.inter-24-blackitalic {
+    -fx-font-family: "Inter 24pt Black Italic";
+    -fx-font-size: 24px;
+}
+.inter-24-blackitalic-nosize {
+    -fx-font-family: "Inter 24pt Black Italic";
+}
+
+.inter-28-thin {
+    -fx-font-family: "Inter 28pt Thin";
+    -fx-font-size: 28px;
+}
+.inter-28-thin-nosize {
+    -fx-font-family: "Inter 28pt Thin";
+}
+
+.inter-28-thinitalic {
+    -fx-font-family: "Inter 28pt Thin Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-thinitalic-nosize {
+    -fx-font-family: "Inter 28pt Thin Italic";
+}
+
+.inter-28-extralight {
+    -fx-font-family: "Inter 28pt ExtraLight";
+    -fx-font-size: 28px;
+}
+.inter-28-extralight-nosize {
+    -fx-font-family: "Inter 28pt ExtraLight";
+}
+
+.inter-28-extralightitalic {
+    -fx-font-family: "Inter 28pt ExtraLight Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-extralightitalic-nosize {
+    -fx-font-family: "Inter 28pt ExtraLight Italic";
+}
+
+.inter-28-light {
+    -fx-font-family: "Inter 28pt Light";
+    -fx-font-size: 28px;
+}
+.inter-28-light-nosize {
+    -fx-font-family: "Inter 28pt Light";
+}
+
+.inter-28-lightitalic {
+    -fx-font-family: "Inter 28pt Light Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-lightitalic-nosize {
+    -fx-font-family: "Inter 28pt Light Italic";
+}
+
+.inter-28-regular {
+    -fx-font-family: "Inter 28pt Regular";
+    -fx-font-size: 28px;
+}
+.inter-28-regular-nosize {
+    -fx-font-family: "Inter 28pt Regular";
+}
+
+.inter-28-italic {
+    -fx-font-family: "Inter 28pt Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-italic-nosize {
+    -fx-font-family: "Inter 28pt Italic";
+}
+
+.inter-28-medium {
+    -fx-font-family: "Inter 28pt Medium";
+    -fx-font-size: 28px;
+}
+.inter-28-medium-nosize {
+    -fx-font-family: "Inter 28pt Medium";
+}
+
+.inter-28-mediumitalic {
+    -fx-font-family: "Inter 28pt Medium Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-mediumitalic-nosize {
+    -fx-font-family: "Inter 28pt Medium Italic";
+}
+
+.inter-28-semibold {
+    -fx-font-family: "Inter 28pt SemiBold";
+    -fx-font-size: 28px;
+}
+.inter-28-semibold-nosize {
+    -fx-font-family: "Inter 28pt SemiBold";
+}
+
+.inter-28-semibolditalic {
+    -fx-font-family: "Inter 28pt SemiBold Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-semibolditalic-nosize {
+    -fx-font-family: "Inter 28pt SemiBold Italic";
+}
+
+.inter-28-bold {
+    -fx-font-family: "Inter 28pt Bold";
+    -fx-font-size: 28px;
+}
+.inter-28-bold-nosize {
+    -fx-font-family: "Inter 28pt Bold";
+}
+
+.inter-28-bolditalic {
+    -fx-font-family: "Inter 28pt Bold Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-bolditalic-nosize {
+    -fx-font-family: "Inter 28pt Bold Italic";
+}
+
+.inter-28-extrabold {
+    -fx-font-family: "Inter 28pt ExtraBold";
+    -fx-font-size: 28px;
+}
+.inter-28-extrabold-nosize {
+    -fx-font-family: "Inter 28pt ExtraBold";
+}
+
+.inter-28-extrabolditalic {
+    -fx-font-family: "Inter 28pt ExtraBold Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-extrabolditalic-nosize {
+    -fx-font-family: "Inter 28pt ExtraBold Italic";
+}
+
+.inter-28-black {
+    -fx-font-family: "Inter 28pt Black";
+    -fx-font-size: 28px;
+}
+.inter-28-black-nosize {
+    -fx-font-family: "Inter 28pt Black";
+}
+
+.inter-28-blackitalic {
+    -fx-font-family: "Inter 28pt Black Italic";
+    -fx-font-size: 28px;
+}
+.inter-28-blackitalic-nosize {
+    -fx-font-family: "Inter 28pt Black Italic";
+}
+

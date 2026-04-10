@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<VBox alignment="CENTER" maxHeight="680.0" maxWidth="600.0" minHeight="680.0" minWidth="600.0" prefHeight="680.0" prefWidth="600.0" spacing="40.0" styleClass="root-container" stylesheets="@../css/SignIn.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mohammadkalaf.controllers.SignInController">
+
+    <VBox alignment="CENTER" prefHeight="223.0" prefWidth="611.0" spacing="10.0">
+      <StackPane maxHeight="140.0" maxWidth="140.0" minHeight="140.0" minWidth="140.0" prefHeight="140.0" prefWidth="140.0">
+         <children>
+      
+                           <SVGPath content="M43.75 24.5584L70 39.725L96.25 24.5584M43.75 115.442V85.1667L17.5 70M122.5 70L96.25 85.1667V115.442M19.075 40.6L70 70.0584L120.925 40.6M70 128.8V70M122.5 93.3334V46.6667C122.498 44.6208 121.958 42.6114 120.934 40.8401C119.91 39.0689 118.438 37.598 116.667 36.575L75.8333 13.2417C74.0598 12.2177 72.0479 11.6786 70 11.6786C67.9521 11.6786 65.9402 12.2177 64.1667 13.2417L23.3333 36.575C21.5615 37.598 20.0899 39.0689 19.066 40.8401C18.0422 42.6114 17.5021 44.6208 17.5 46.6667V93.3334C17.5021 95.3793 18.0422 97.3886 19.066 99.1599C20.0899 100.931 21.5615 102.402 23.3333 103.425L64.1667 126.758C65.9402 127.782 67.9521 128.321 70 128.321C72.0479 128.321 74.0598 127.782 75.8333 126.758L116.667 103.425C118.438 102.402 119.91 100.931 120.934 99.1599C121.958 97.3886 122.498 95.3793 122.5 93.3334Z" fill="TRANSPARENT" stroke="#FFFFFF" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="4.0" />
+         </children>
+         <padding>
+            <Insets left="35.0" right="35.0" top="22.88" />
+         </padding>
+      </StackPane>
+
+        <Label styleClass="title-label" text="SIGN IN FORM" />
+    </VBox>
+
+    <VBox maxWidth="600.0" styleClass="form-container">
+
+        <VBox styleClass="input-group">
+            <Label styleClass="input-label" text="Email" />
+            <TextField fx:id="emailField" promptText="example@email.com" styleClass="input-field" />
+        </VBox>
+
+        <VBox styleClass="input-group">
+            <Label styleClass="input-label" text="Password" />
+            <PasswordField fx:id="passwordField" promptText="************" styleClass="input-field" />
+        </VBox>
+
+        <Button fx:id="signInButton" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleSignIn" styleClass="sign-in-button" text="Sign In" />
+
+        <Label styleClass="forgot-password-label" text="Forgot password?" />
+
+    </VBox>
+</VBox>

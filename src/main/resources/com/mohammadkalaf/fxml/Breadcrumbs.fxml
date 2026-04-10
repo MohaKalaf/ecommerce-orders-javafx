@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox alignment="CENTER_LEFT" spacing="12.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mohammadkalaf.controllers.BreadcrumbsController">
+    <Label fx:id="breadcrumbRoot" onMouseClicked="#handleRootClick" styleClass="page-title" text="Page Title" />
+    <Label fx:id="breadcrumbSeparator" styleClass="page-title, breadcrumb-separator" text="&gt;" visible="false" managed="false" />
+    <Label fx:id="breadcrumbCurrent" styleClass="page-title" text="" visible="false" managed="false" />
+</HBox>

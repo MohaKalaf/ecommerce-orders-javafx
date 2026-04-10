@@ -1,0 +1,177 @@
+/* --- Global Backgrounds --- */
+.root-container,
+.orders-table .scroll-bar:vertical,
+.orders-table .scroll-bar:horizontal {
+    -fx-background-color: #FFFFFF;
+}
+
+/* --- Dashboard Containers --- */
+.sidebar,
+.control-dropdown,
+.search-box,
+.pagination-container,
+.orders-table,
+.context-menu {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E5E5;
+}
+
+/* --- Sign In Containers --- */
+.form-container,
+.input-field,
+.custom-alert {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E5E5;
+}
+
+/* --- Hover, Focus & Active States --- */
+.nav-item-active,
+.orders-table .column-header-background {
+    -fx-background-color: #F5F5F5;
+}
+
+.nav-item:hover,
+.menu-item:focused,
+.context-menu .menu-item:hover {
+    -fx-background-color: #F0F0F0;
+}
+
+.input-field:focused {
+    -fx-border-color: #1E1E1E;
+}
+
+/* --- Table Specifics --- */
+.orders-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5E5E5 transparent;
+}
+
+.orders-table .column-header-background {
+    -fx-border-color: transparent transparent #E5E5E5 transparent;
+}
+
+/* --- Primary Text (Standard Dark Gray) --- */
+.avatar-name,
+.nav-label-active,
+.switch-label,
+.page-title,
+.orders-table .table-cell,
+.orders-table .column-header .label,
+.pagination-label,
+.pagination-page,
+.menu-item .label,
+.search-input,
+.title-label,
+.input-label,
+.input-field,
+.forgot-password-label,
+.custom-alert .content.label,
+.custom-alert .header-panel .label {
+    -fx-text-fill: #1E1E1E;
+}
+
+/* --- Selection Text (Darker Black for Active States) --- */
+.context-menu .menu-item:focused .label,
+.context-menu .menu-item:hover .label,
+.dropdown-label.dropdown-label-active { /* <-- SPECIFICITY INCREASED HERE */
+    -fx-text-fill: #000000;
+}
+
+/* --- Secondary Text (Faded Gray) --- */
+.avatar-role,
+.nav-label,
+.dropdown-label,
+.dropdown-label.dropdown-label-default, /* <-- MATCHED SPECIFICITY HERE */
+.pagination-gap,
+.pagination-label-disabled {
+    -fx-text-fill: #666666;
+}
+
+/* --- Placeholders --- */
+.search-input,
+.input-field {
+    -fx-prompt-text-fill: #B3B3B3;
+}
+
+/* --- Inverted Buttons (Dark in Light Mode) --- */
+.pagination-page-active {
+    -fx-background-color: #1E1E1E;
+    -fx-text-fill: #FFFFFF;
+}
+
+.primary-button,
+.sign-in-button,
+.custom-alert .button-bar .button {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #1E1E1E;
+    -fx-text-fill: #FFFFFF;
+}
+
+.primary-button:hover,
+.sign-in-button:hover,
+.custom-alert .button-bar .button:hover {
+    -fx-background-color: #333333;
+}
+
+/* --- Toggle Switch Visuals (Light Mode) --- */
+.switch-track {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #1E1E1E;
+}
+
+#toggleCircle, .sidebar Circle {
+    -fx-fill: #FFFFFF !important;
+}
+
+/* --- SVG Icon Theme Inversions --- */
+.sidebar SVGPath,
+.control-dropdown SVGPath,
+.search-box SVGPath,
+.orders-table SVGPath,
+.pagination-container SVGPath {
+    -fx-stroke: #1E1E1E;
+}
+
+.primary-button SVGPath {
+    -fx-stroke: #FFFFFF;
+}
+
+.root-container > VBox > StackPane > SVGPath {
+    -fx-fill: #1E1E1E;
+}
+
+/* --- Fixes the dark empty space below records in Light Mode --- */
+.orders-table .table-row-cell:empty {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+.orders-table .virtual-flow,
+.orders-table .virtual-flow .viewport {
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* --- Product Card Light Mode Overrides --- */
+.product-card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E5E5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 2);
+}
+
+.product-image-placeholder {
+    -fx-fill: #F0F0F0;
+}
+
+.product-title {
+    -fx-text-fill: #1E1E1E;
+}
+
+.product-edit-btn {
+    -fx-border-color: #1E1E1E;
+    -fx-text-fill: #1E1E1E;
+}
+
+.product-edit-btn:hover {
+    -fx-background-color: #F5F5F5;
+}

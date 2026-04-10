@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="1080.0" maxWidth="1920.0" minHeight="1080.0" minWidth="1920.0" prefHeight="1080.0" prefWidth="1920.0" styleClass="root-container" stylesheets="@../css/AdminOrdersDashboard.css, @../css/fonts.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mohammadkalaf.controllers.PlaceholderDashboardController">
+
+    <AnchorPane maxHeight="140.0" minHeight="140.0" prefHeight="140.0">
+        <fx:include fx:id="breadcrumbs" source="Breadcrumbs.fxml" layoutX="56.0" layoutY="42.0" />
+    </AnchorPane>
+
+    <HBox spacing="37.0" VBox.vgrow="ALWAYS">
+        <padding>
+            <Insets bottom="60.0" left="51.0" right="130.0" top="0.0" />
+        </padding>
+
+        <fx:include fx:id="sidebar" source="Sidebar.fxml" />
+
+        <StackPane HBox.hgrow="ALWAYS">
+            <VBox alignment="CENTER" spacing="16.0">
+                <Label styleClass="page-title" text="Out of Scope" />
+                <Label styleClass="nav-label" text="This feature is implemented in another individual component of the e-commerce system." textAlignment="CENTER" wrapText="true" />
+            </VBox>
+        </StackPane>
+    </HBox>
+</VBox>

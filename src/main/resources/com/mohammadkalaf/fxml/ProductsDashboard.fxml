@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<?import javafx.scene.control.Button?>
+<VBox maxHeight="1080.0" maxWidth="1920.0" minHeight="1080.0" minWidth="1920.0" prefHeight="1080.0" prefWidth="1920.0" styleClass="root-container" stylesheets="@../css/AdminOrdersDashboard.css, @../css/fonts.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mohammadkalaf.controllers.ProductsDashboardController">
+
+    <AnchorPane maxHeight="140.0" minHeight="140.0" prefHeight="140.0">
+        <fx:include fx:id="breadcrumbs" layoutX="56.0" layoutY="42.0" source="Breadcrumbs.fxml" />
+
+        <HBox alignment="CENTER_RIGHT" layoutY="63.0" spacing="16.0" AnchorPane.rightAnchor="130.0">
+            <children>
+                <Button fx:id="btnViewDraft" onAction="#handleViewDraft"
+                        prefHeight="45.0" styleClass="primary-button"
+                        text="Draft Order (0)" visible="false" managed="false" />
+            </children>
+        </HBox>
+    </AnchorPane>
+
+    <HBox prefWidth="1725.0" spacing="37.0" styleClass="root-container" VBox.vgrow="ALWAYS">
+        <children>
+            <fx:include fx:id="sidebar" prefHeight="1920.0" source="Sidebar.fxml" />
+
+            <VBox HBox.hgrow="ALWAYS">
+                <padding>
+                    <Insets bottom="30.0" left="40.0" right="40.0" />
+                </padding>
+                <children>
+                    <HBox alignment="CENTER_LEFT" spacing="15.0">
+                        <children>
+                            <HBox alignment="CENTER_LEFT" prefHeight="45.0" spacing="10.0" styleClass="search-box" HBox.hgrow="ALWAYS">
+                                <children>
+                                    <SVGPath content="M 15.5 14 L 14.71 14 L 14.43 13.72 C 15.41 12.59 16 11.11 16 9.5 C 16 5.91 13.09 3 9.5 3 C 5.91 3 3 5.91 3 9.5 C 3 13.09 5.91 16 9.5 16 C 11.11 16 12.59 15.41 13.72 14.43 L 14 14.71 L 14 15.5 L 19 20.49 L 20.49 19 L 15.5 14 Z M 9.5 14 C 7.01 14 5 11.99 5 9.5 C 5 7.01 7.01 5 9.5 5 C 11.99 5 14 7.01 14 9.5 C 14 11.99 11.99 14 9.5 14 Z" fill="#666666" />
+                                    <TextField fx:id="searchField" promptText="Search products by name or category..." styleClass="search-input" HBox.hgrow="ALWAYS" />
+                                </children>
+                                <HBox.margin><Insets top="2.0" /></HBox.margin>
+                            </HBox>
+
+                            <HBox alignment="CENTER" onMouseClicked="#handleCategoryFilter" prefHeight="45.0" spacing="10.0" style="-fx-cursor: hand;" styleClass="control-dropdown">
+                                <padding><Insets left="15.0" right="15.0" /></padding>
+                                <children>
+                                    <Label fx:id="categoryFilterLabel" styleClass="dropdown-label" text="All Categories" />
+                                    <SVGPath fx:id="categoryArrow" content="M 0 0 L 4 4 L 8 0" fill="#666666" />
+                                </children>
+                            </HBox>
+
+                            <VBox alignment="CENTER_LEFT" spacing="2.0">
+                                <children>
+                                    <HBox spacing="10.0">
+                                        <children>
+                                            <Label fx:id="priceValueLabel" styleClass="dropdown-label-active" text="Max: £1000" />
+                                        </children>
+                                    </HBox>
+                                    <Slider fx:id="priceSlider" max="1000.0" prefWidth="150.0" value="1000.0" />
+                                </children>
+                            </VBox>
+                        </children>
+                    </HBox>
+
+                    <ScrollPane fitToWidth="true" style="-fx-background-color: transparent; -fx-background: transparent;" VBox.vgrow="ALWAYS">
+                        <content>
+                            <FlowPane fx:id="productsGrid" hgap="20.0" vgap="20.0">
+                                <padding>
+                                    <Insets bottom="10.0" left="2.0" right="10.0" top="10.0" />
+                                </padding>
+                            </FlowPane>
+                        </content>
+                    </ScrollPane>
+                </children>
+            </VBox>
+        </children>
+        <padding>
+            <Insets bottom="60.0" left="51.0" right="130.0" />
+        </padding>
+    </HBox>
+</VBox>

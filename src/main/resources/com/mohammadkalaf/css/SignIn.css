@@ -1,0 +1,115 @@
+.root-container {
+    -fx-background-color: #121212;
+    -fx-padding: 0;
+}
+
+/* Form_Log_In */
+.form-container {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 24px;
+    -fx-spacing: 24px;
+}
+
+/* Text_Subtitle */
+.title-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt Bold";
+    -fx-font-size: 48px;
+}
+
+.input-group {
+    -fx-spacing: 8px;
+}
+
+/* Label */
+.input-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+}
+
+/* Input Value */
+.input-field {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.4);
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-padding: 12px 16px 12px 16px;
+    -fx-pref-height: 53px;
+}
+
+.input-field:focused {
+    -fx-border-color: #FFFFFF;
+}
+
+/* Button */
+.sign-in-button {
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #F5F5F5;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #1E1E1E;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-pref-height: 53px;
+    -fx-cursor: hand;
+}
+
+.sign-in-button:hover {
+    -fx-background-color: #D6D6D6;
+}
+
+/* Text_Link */
+.forgot-password-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px;
+    -fx-cursor: hand;
+}
+
+.forgot-password-label:hover {
+    -fx-underline: true;
+}
+
+/* Target the DialogPane container */
+.custom-alert {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #444444;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+/* Style the text inside the alert */
+.custom-alert .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Inter 24pt SemiBold";
+    -fx-font-size: 24px; /* Increased size to combat the low DPI look */
+    -fx-padding: 24px;
+}
+
+/* Style the "OK" button inside the alert */
+.custom-alert .button {
+    -fx-background-color: #F5F5F5;
+    -fx-text-fill: #1E1E1E;
+    -fx-font-family: "Inter 18pt Bold";
+    -fx-font-size: 18px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.custom-alert .button:hover {
+    -fx-background-color: #D6D6D6;
+}
+
+/* Ensure the button bar area is also dark */
+.custom-alert > .button-bar > .container {
+    -fx-background-color: #1E1E1E;
+}

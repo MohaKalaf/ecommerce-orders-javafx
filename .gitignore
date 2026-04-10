@@ -1,0 +1,42 @@
+# Compiled class files
+target/
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+.vscode/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite database (regenerated from schema at runtime)
+orders_system.db
+
+# SQLite Browser project files
+*.sqbpro
+
+# Generated PDF invoices
+Invoice_*.pdf
+
+# Backup/scratch files
+src/main/resources/com/mohammadkalaf/backup/
