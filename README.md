@@ -1,6 +1,7 @@
 # E-Commerce Orders Management System
 
 A JavaFX desktop application for managing customer orders within a modular e-commerce marketplace.
+Design made in Figma.
 
 > **Academic Project** — Developed as part of the NC1605 Group Project module at Brunel University London. The full system is composed of seven independent components built by different team members. **I was responsible for the Orders module**, covering everything from UI design through to database logic and PDF invoice generation.
 
@@ -13,10 +14,10 @@ A JavaFX desktop application for managing customer orders within a modular e-com
 </p>
 
 > *The image above shows the conceptual Figma design for the complete system. Due to time constraints, not all screens and sub-components were fully implemented — see [Future Improvements](#future-improvements) for what would be completed given more time.*
-
+(Figma - Design User Flow)
 ## What It Does
 
-The system lets administrators and customers manage the full order lifecycle through a polished dark/light themed interface:
+The system lets administrators and customers manage the full order lifecycle through a polished dark/light themed interface made in figma and ported into FXML using JavaFX:
 
 - **Sign in** with role-based authentication (Admin vs Customer) that routes each user to their appropriate dashboard
 - **Browse products** on a filterable card grid with category, price range, and text search — add items to a draft order
@@ -52,12 +53,12 @@ src/main/java/com/mohammadkalaf/
 
 | Layer | Technology |
 |---|---|
+| Design Tool | Figma (wireframes & prototyping) |
 | Language | Java 21 |
 | UI Framework | JavaFX 21 + FXML + CSS |
 | Database | SQLite 3.49 (via JDBC) |
 | PDF Generation | Apache PDFBox 2.0 |
 | Build Tool | Maven |
-| Design Tool | Figma (wireframes & prototyping) |
 
 ## Database Schema
 
